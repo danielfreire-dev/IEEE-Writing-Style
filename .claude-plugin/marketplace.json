@@ -1,0 +1,35 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ieee-writing-style-marketplace",
+  "version": "1.0.0",
+  "description": "IEEE Editorial Style Manual for Authors plugin for writing, editing, and reviewing IEEE Transactions, Journals, and Letters manuscripts.",
+  "owner": {
+    "name": "Daniel Freire",
+    "url": "https://github.com/danielfreire-dev"
+  },
+  "plugins": [
+    {
+      "name": "ieee-writing-style",
+      "description": "Draft, edit, format, and review IEEE Transactions, Journals, and Letters manuscripts according to the IEEE Editorial Style Manual for Authors (July 2024).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Daniel Freire",
+        "url": "https://github.com/danielfreire-dev"
+      },
+      "source": "./plugins/ieee-writing-style",
+      "category": "productivity",
+      "keywords": [
+        "ieee",
+        "academic-writing",
+        "editorial-style",
+        "transactions",
+        "latex",
+        "manuscript-review",
+        "inclusive-language"
+      ],
+      "homepage": "https://github.com/danielfreire-dev/IEEE-Writing-Style",
+      "repository": "https://github.com/danielfreire-dev/IEEE-Writing-Style",
+      "license": "Apache-2.0"
+    }
+  ]
+}

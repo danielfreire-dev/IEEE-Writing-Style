@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this skill or plugin, please cite it using these metadata along with the underlying IEEE Editorial Style Manual for Authors."
+title: "IEEE Writing Style Agent Skill and Plugin"
+type: software
+abstract: "An Agent Skill and marketplace-compatible plugin for Claude Code and OpenAI Codex that enforces the IEEE Editorial Style Manual for Authors (Updated 29 July 2024) when drafting, copyediting, and reviewing IEEE Transactions, Journals, and Letters manuscripts."
+version: "1.0.0"
+date-released: "2026-12-17"
+license: Apache-2.0
+repository-code: "https://github.com/danielfreire-dev/IEEE-Writing-Style"
+url: "https://github.com/danielfreire-dev/IEEE-Writing-Style"
+keywords:
+  - "ieee"
+  - "ieee-editorial-style"
+  - "academic-writing"
+  - "agent-skills"
+  - "claude-code-plugin"
+  - "codex-plugin"
+  - "technical-writing"
+authors:
+  - family-names: "Freire"
+    given-names: "Daniel"
+    website: "https://github.com/danielfreire-dev"
+references:
+  - type: manual
+    title: "IEEE Editorial Style Manual for Authors"
+    authors:
+      - name: "IEEE Publishing Operations"
+    year: 2024
+    date-published: "2024-07-29"
+    institution:
+      name: "IEEE"
+      address: "445 Hoes Lane"
+      city: "Piscataway"
+      region: "NJ"
+      post-code: "08854"
+      country: "US"
+    copyright: "© 2024 IEEE"

@@ -1,0 +1,42 @@
+{
+  "name": "ieee-writing-style",
+  "version": "1.0.0",
+  "description": "Draft, edit, format, and review IEEE Transactions, Journals, and Letters manuscripts according to the IEEE Editorial Style Manual for Authors (Updated 29 July 2024).",
+  "author": {
+    "name": "Daniel Freire",
+    "url": "https://github.com/danielfreire-dev"
+  },
+  "homepage": "https://github.com/danielfreire-dev/IEEE-Writing-Style",
+  "repository": "https://github.com/danielfreire-dev/IEEE-Writing-Style",
+  "license": "Apache-2.0",
+  "keywords": [
+    "ieee",
+    "ieee-transactions",
+    "academic-writing",
+    "editorial-style",
+    "manuscript-review",
+    "latex",
+    "technical-writing",
+    "inclusive-language"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "IEEE Writing Style",
+    "shortDescription": "Write, edit, and audit IEEE Transactions, Journals, and Letters manuscripts.",
+    "longDescription": "Applies the IEEE Editorial Style Manual for Authors (Updated 29 July 2024) to drafting, copyediting, formatting, and reviewing IEEE manuscripts, covering article structure, titles, bylines, first footnotes, abstracts, index terms, nomenclature, headings, equations, references, figures/tables, biographies, American English grammar/hyphenation, SI units/symbols, and inclusive language.",
+    "developerName": "Daniel Freire",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/danielfreire-dev/IEEE-Writing-Style",
+    "privacyPolicyURL": "https://github.com/danielfreire-dev/IEEE-Writing-Style/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/danielfreire-dev/IEEE-Writing-Style/blob/main/LICENSE",
+    "defaultPrompt": [
+      "Review this IEEE paper draft against the IEEE Editorial Style Manual.",
+      "Format my title, byline, first footnote, abstract, and index terms in IEEE Transactions style.",
+      "Check this manuscript for IEEE grammar, hyphenation, units, math style, and inclusive language."
+    ]
+  }
+}

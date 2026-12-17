@@ -1,0 +1,22 @@
+{
+  "name": "ieee-writing-style-marketplace",
+  "interface": {
+    "displayName": "IEEE Writing Style Marketplace"
+  },
+  "plugins": [
+    {
+      "name": "ieee-writing-style",
+      "version": "1.0.0",
+      "description": "Draft, edit, format, and review IEEE Transactions, Journals, and Letters manuscripts according to the IEEE Editorial Style Manual for Authors (July 2024).",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ieee-writing-style"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
